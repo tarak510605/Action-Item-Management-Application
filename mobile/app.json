@@ -1,0 +1,18 @@
+{
+  "expo": {
+    "name": "Action Items",
+    "slug": "action-item-manager",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "platforms": ["ios", "android"],
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#2196F3"
+      }
+    }
+  }
+}

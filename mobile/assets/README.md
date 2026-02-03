@@ -1,0 +1,2 @@
+# Placeholder for icon.png
+# This is a placeholder. Replace with actual 1024x1024 app icon
